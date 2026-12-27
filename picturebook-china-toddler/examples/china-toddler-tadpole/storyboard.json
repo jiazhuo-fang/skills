@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 3,
+  "title": "Little Tadpole Finds Mom — Paper Production",
+  "profile": "china-toddler-2-3",
+  "sceneCount": 8,
+  "videoPlan": {
+    "pilotSceneId": "04"
+  },
+  "audience": {
+    "market": "CN",
+    "ageMonths": [
+      24,
+      36
+    ],
+    "homeLanguage": "zh-CN",
+    "englishStartingPoint": "new",
+    "caregiver": "parent"
+  },
+  "creativeIntent": {
+    "childNeed": "Enjoy a short, safe search story and anticipate the answer to one repeated question.",
+    "caregiverNeed": "Easy Chinese pointing prompts and an off-screen animal-picture game; no English teaching script required.",
+    "developmentGoal": "Notice duck versus frog features and express a simple question about a familiar caregiver.",
+    "observableResponse": "Points to the duck bill or frog on the lily pad, gestures, or asks/answers in Chinese without pressure.",
+    "englishPhrase": "Are you my mom?",
+    "usageMoment": "When looking at animal toys or pictures together, ask the playful question rather than testing vocabulary.",
+    "playfulMechanic": "One wrong guess makes the repeated question predictable; visible feathers contrast with the frog's smooth green skin.",
+    "resolution": "Mama frog appears clearly, answers gently, and stays near the tadpole in the water.",
+    "screenUse": "caregiver-reference",
+    "parentGuide": {
+      "before": "拿鸭子和青蛙玩具，问：小蝌蚪会先遇到谁？",
+      "during": "鸭子出现时指指鸭嘴；青蛙出现时让孩子自己找一找，不催说英语。",
+      "after": "你发现妈妈在哪里？孩子指一指或用中文回答就好。",
+      "offscreenPlay": "用纸质动物图卡玩找妈妈；可单独播放英文配音，不安排孩子盯屏幕。"
+    }
+  },
+  "stylePrefix": "Original calm photoreal pond study for caregivers. True animal anatomy, stable shallow water and natural morning light, clear silhouettes, restrained movement, large visible subjects. No text, logos, cartoon faces, human hands or implausible limbs.",
+  "visualBible": {
+    "anchorDescription": "Reference atlas showing three distinct real pond animals clearly: a small charcoal-black legless tadpole with oval body and translucent finned tail, a brown-and-cream adult duck with feathers and broad bill, and a green adult pond frog crouching on a lily pad. Consistent shallow pond, reeds left, large lily pad right, soft morning light. Macro-scale tadpole remains biologically smaller than duck and frog; camera close-ups make it visible without changing its anatomy.",
+    "mustKeep": [
+      "legless charcoal-black tadpole stays submerged",
+      "feathered adult duck with broad bill",
+      "green four-legged frog crouches on lily pad",
+      "shallow pond, reeds left, lily pad right",
+      "no text or human anatomy"
+    ]
+  },
+  "cast": [
+    {
+      "id": "tadpole",
+      "visualDescription": "Small legless charcoal-black tadpole, translucent finned tail, always swimming in water.",
+      "voice": "en-US-AnaNeural",
+      "voiceRole": "child",
+      "voiceStyle": "Curious, gentle young voice without exaggerated squeals; imagined voiceover, not literal lip sync."
+    },
+    {
+      "id": "duck",
+      "visualDescription": "Adult brown-and-cream duck with a broad bill, feathers and natural swimming posture.",
+      "voice": "en-US-GuyNeural",
+      "voiceRole": "peer",
+      "voiceStyle": "Friendly contrasting adult voice; duck is an older pond friend, not another child."
+    },
+    {
+      "id": "mama",
+      "visualDescription": "Adult green pond frog, pale throat, four legs and a natural crouch on a lily pad.",
+      "voice": "en-US-JennyNeural",
+      "voiceRole": "caregiver",
+      "voiceStyle": "Warm reassuring adult voice; do not suggest a human mouth or a hug."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "title": "Where is Mom?",
+      "beat": "hook",
+      "speaker": "tadpole",
+      "lineType": "dialogue",
+      "english": "Where is Mom?",
+      "chinese": "妈妈在哪里？",
+      "durationSeconds": 5.5,
+      "imagePrompt": "Shallow clear pond by reeds. One legless charcoal tadpole in foreground water faces the reeds. A distant duck shape floats in the upper right, not yet identifiable; lily pad remains to the right. Keep the approved animal atlas.",
+      "motionPrompt": "Tadpole slowly sweeps its tail once, turns toward the reeds and pauses. The duck remains distant. Water-level camera remains still; do not add limbs or text.",
+      "shot": {
+        "setting": "clear pond beside reeds",
+        "characterIds": [
+          "tadpole",
+          "duck"
+        ],
+        "framing": "water-level medium-wide with tadpole visible in foreground",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 0.6,
+        "startState": "Tadpole floats in clear water facing reeds; duck is distant at upper right.",
+        "visibleAction": "Tadpole turns toward a distant duck shape and pauses.",
+        "endState": "Tadpole pauses facing reeds; duck remains distant at upper right.",
+        "performanceCue": "Curiosity rather than separation distress; the tail settles visibly.",
+        "viewerShouldNotice": "The child can spot another animal before the tadpole reaches it.",
+        "acceptance": {
+          "mustSee": [
+            "Tadpole is legless and underwater",
+            "Duck is a distant natural shape"
+          ],
+          "rejectIf": [
+            "Duck teleports close",
+            "Tadpole grows legs",
+            "Frantic movement replaces the pause"
+          ]
+        },
+        "continuityFromPrevious": "opening",
+        "negativeConstraints": [
+          "No human face or lips on animals",
+          "No text",
+          "No camera jump"
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "title": "A duck arrives",
+      "beat": "explore",
+      "speaker": "duck",
+      "lineType": "dialogue",
+      "english": "Hello, little tadpole.",
+      "chinese": "你好呀，小蝌蚪。",
+      "durationSeconds": 5,
+      "imagePrompt": "Same pond, reeds left and lily pad right. The duck begins floating nearer above the small submerged tadpole; show feathers and bill distinctly. Keep both anatomies and positions from the anchor.",
+      "motionPrompt": "Duck paddles gently from the distant upper right to the water above the tadpole, then stops. Tadpole remains underwater. One move, fixed camera; no speaking beak animation.",
+      "shot": {
+        "setting": "clear pond beside reeds",
+        "characterIds": [
+          "tadpole",
+          "duck"
+        ],
+        "framing": "medium two-animal water-level shot",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 1,
+        "startState": "Tadpole pauses facing reeds; duck remains distant at upper right.",
+        "visibleAction": "Duck paddles closer and stops above the tadpole.",
+        "endState": "Duck floats above tadpole; tadpole pauses under water.",
+        "performanceCue": "Unhurried friendly arrival; duck does not loom threateningly.",
+        "viewerShouldNotice": "The bill and feathers belong to the duck, not the tadpole.",
+        "acceptance": {
+          "mustSee": [
+            "Duck comes closer by paddling",
+            "Bill remains broad and feathers clear"
+          ],
+          "rejectIf": [
+            "Duck becomes a frog",
+            "Tadpole exits the water"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "01",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No animal morphing",
+          "No unexpected new animals",
+          "No on-screen text"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "title": "Ask the duck",
+      "beat": "explore",
+      "speaker": "tadpole",
+      "lineType": "dialogue",
+      "english": "Are you my mom?",
+      "chinese": "你是我的妈妈吗？",
+      "durationSeconds": 5.5,
+      "imagePrompt": "Same reeds-side pond and the exact duck from shot 02 floating above the same small legless tadpole. Tadpole angles its head upward while still submerged. Bill and feathers clearly in shot.",
+      "motionPrompt": "Tadpole gently raises its gaze toward the duck and waits. Duck stays afloat. No literal lip sync, no added legs, no abrupt camera movement.",
+      "shot": {
+        "setting": "clear pond beside reeds",
+        "characterIds": [
+          "tadpole",
+          "duck"
+        ],
+        "framing": "steady water-level close two-shot, both faces and bill readable",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 0.8,
+        "startState": "Duck floats above tadpole; tadpole pauses under water.",
+        "visibleAction": "Tadpole tilts slightly up toward the duck and waits.",
+        "endState": "Tadpole hovers beneath duck; duck faces tadpole.",
+        "performanceCue": "Pause after the question so the answer feels anticipated.",
+        "viewerShouldNotice": "The tadpole clearly addresses the duck rather than a disembodied narrator.",
+        "acceptance": {
+          "mustSee": [
+            "Tadpole remains under the surface",
+            "Duck and tadpole face one another"
+          ],
+          "rejectIf": [
+            "Both animals talk in one shot",
+            "Tadpole sprouts legs"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "02",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "One voice only",
+          "No cartoon mouth movement",
+          "No text"
+        ]
+      },
+      "interaction": {
+        "caregiverCue": "指一指鸭嘴：小蝌蚪在问谁？",
+        "childMayDo": "指向鸭子、模仿游动，或用中文说“鸭子”。"
+      }
+    },
+    {
+      "id": "04",
+      "title": "Not the duck",
+      "beat": "surprise",
+      "speaker": "duck",
+      "lineType": "dialogue",
+      "english": "No. I am a duck.",
+      "chinese": "不是呀，我是鸭子。",
+      "durationSeconds": 6,
+      "imagePrompt": "Same pond, duck with brown-and-cream feathers above the legless tadpole. Show the duck's wing folded against its body and a distant lily pad right; tadpole remains in clear water. Natural anatomy.",
+      "motionPrompt": "Duck gently raises and lowers one feathered wing to show its feathers. Tadpole remains submerged and glances toward the distant lily pad. Keep both in the same pond; no extra animals.",
+      "shot": {
+        "setting": "clear pond beside reeds",
+        "characterIds": [
+          "tadpole",
+          "duck"
+        ],
+        "framing": "medium shot with entire duck wing and tadpole visible",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 3,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 1.4,
+        "startState": "Tadpole hovers beneath duck; duck faces tadpole.",
+        "visibleAction": "Duck raises and lowers one feathered wing once.",
+        "endState": "Duck floats by reeds with wing folded; tadpole faces distant lily pad.",
+        "performanceCue": "Gentle refusal; give a clear beat for the viewer to notice the feathers.",
+        "viewerShouldNotice": "Duck's bill and feathers are visible evidence that this is a duck, not Mama Frog.",
+        "acceptance": {
+          "mustSee": [
+            "Duck wing visibly opens once",
+            "Feathers stay duck feathers",
+            "Tadpole remains in the pond"
+          ],
+          "rejectIf": [
+            "Duck changes species or wing count",
+            "Tadpole appears above water",
+            "Answer is only heard but no difference is shown"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "03",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No slapstick fear",
+          "No human hands",
+          "No text"
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "title": "Follow the lily pad",
+      "beat": "explore",
+      "speaker": "tadpole",
+      "lineType": "dialogue",
+      "english": "I see a green frog!",
+      "chinese": "我看到一只绿青蛙！",
+      "durationSeconds": 5.5,
+      "imagePrompt": "Same continuous pond journey from reeds to lily pad. The same legless black tadpole begins swimming away from reeds toward a large lily pad on the right, with the same green frog visible in the distance. Duck is behind and out of frame.",
+      "motionPrompt": "Tadpole swims one calm short path through water toward the lily pad and settles below the frog. Keep frog still and pond geography consistent; no scene teleport, no walking, no on-screen text.",
+      "shot": {
+        "setting": "clear pond beside lily pad",
+        "characterIds": [
+          "tadpole",
+          "mama"
+        ],
+        "framing": "water-level medium-wide showing tadpole's path from reeds to lily pad",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 0.8,
+        "startState": "Tadpole swims from reeds toward distant lily pad; frog visible far ahead.",
+        "visibleAction": "Tadpole swims one continuous path to the lily pad.",
+        "endState": "Tadpole hovers below lily pad; Mama frog crouches above.",
+        "performanceCue": "Curiosity turns into visible approach, not a jump between two unrelated locations.",
+        "viewerShouldNotice": "The child can follow the same tadpole from duck to frog within one pond.",
+        "acceptance": {
+          "mustSee": [
+            "Tadpole remains underwater during the whole crossing",
+            "Frog becomes clearer as the tadpole reaches the lily pad"
+          ],
+          "rejectIf": [
+            "Tadpole teleports to the leaf",
+            "Duck becomes frog",
+            "Pond geography flips left-to-right"
+          ]
+        },
+        "continuityFromPrevious": "new_space",
+        "fromSceneId": "04",
+        "seamFromPrevious": {
+          "type": "crossfade",
+          "durationSeconds": 0.3
+        },
+        "negativeConstraints": [
+          "No human limbs",
+          "No location jump",
+          "No on-screen text"
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "title": "One more question",
+      "beat": "explore",
+      "speaker": "tadpole",
+      "lineType": "dialogue",
+      "english": "Are you my mom?",
+      "chinese": "你是我的妈妈吗？",
+      "durationSeconds": 5.5,
+      "imagePrompt": "After the continuous pond crossing, the same legless tadpole hovers below the lily pad. The green four-legged adult frog crouches above on the leaf; duck is no longer in shot. Keep both animals' positions and soft morning light.",
+      "motionPrompt": "Tadpole pauses under the lily pad and looks up at the frog. Frog remains in a natural crouch. No legs on tadpole, no abrupt jump, no on-screen text.",
+      "shot": {
+        "setting": "clear pond beside lily pad",
+        "characterIds": [
+          "tadpole",
+          "mama"
+        ],
+        "framing": "medium two-animal shot with tadpole below and frog above",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 0.8,
+        "startState": "Tadpole hovers below lily pad; Mama frog crouches above.",
+        "visibleAction": "Tadpole pauses under the lily pad and looks up at the frog.",
+        "endState": "Tadpole pauses below lily pad; Mama frog looks down.",
+        "performanceCue": "Curious recognition grows without making the frog look like a person.",
+        "viewerShouldNotice": "Green frog on the lily pad is a different animal from the feathered duck.",
+        "acceptance": {
+          "mustSee": [
+            "Frog crouches on a lily pad with four legs",
+            "Tadpole remains legless and underwater"
+          ],
+          "rejectIf": [
+            "Frog stands upright",
+            "Duck remains in this shot",
+            "Tadpole crawls onto leaf"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "05",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No human face or hands",
+          "No additional animals",
+          "No text"
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "title": "Mama answers",
+      "beat": "resolve",
+      "speaker": "mama",
+      "lineType": "dialogue",
+      "english": "Yes. I am your mom.",
+      "chinese": "是的，我是你的妈妈。",
+      "durationSeconds": 5.5,
+      "imagePrompt": "Same lily-pad view and same green frog from shot 06. Frog remains crouched on the leaf, looking at the same legless tadpole below in water. Maintain consistent green skin and morning light.",
+      "motionPrompt": "Frog looks down and blinks once while her throat moves subtly; tadpole stays in the water facing her. Do not animate human speech lips or add a hug.",
+      "shot": {
+        "setting": "clear pond beside lily pad",
+        "characterIds": [
+          "tadpole",
+          "mama"
+        ],
+        "framing": "medium close two-shot, both subjects and lily pad legible",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 1,
+        "startState": "Tadpole pauses below lily pad; Mama frog looks down.",
+        "visibleAction": "Mama frog blinks once while maintaining eye contact with the tadpole.",
+        "endState": "Mama frog faces tadpole from lily pad; tadpole rests below.",
+        "performanceCue": "Warm, non-human response; leave a short pause after the answer.",
+        "viewerShouldNotice": "The frog's reassuring gaze matches the adult voice heard in this shot.",
+        "acceptance": {
+          "mustSee": [
+            "Only Mama frog speaks in the narration",
+            "Frog remains four-legged on lily pad"
+          ],
+          "rejectIf": [
+            "Voice sounds like the duck or child",
+            "Frog develops human lips",
+            "Tadpole suddenly grows legs"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "06",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No second speaker",
+          "No human gestures",
+          "No text"
+        ]
+      }
+    },
+    {
+      "id": "08",
+      "title": "Together in the pond",
+      "beat": "settle",
+      "speaker": "tadpole",
+      "lineType": "dialogue",
+      "english": "Mom! I found you.",
+      "chinese": "妈妈！我找到你了。",
+      "durationSeconds": 6,
+      "imagePrompt": "Same pond beside lily pad, same green four-legged frog on leaf and same legless charcoal tadpole in water below. Both animals remain close, warm morning light, natural animal anatomy.",
+      "motionPrompt": "Tadpole swims one small slow semicircle beside the lily pad and settles under Mama Frog; frog stays gently crouched. No touching with hands, no walking, no literal hug.",
+      "shot": {
+        "setting": "clear pond beside lily pad",
+        "characterIds": [
+          "tadpole",
+          "mama"
+        ],
+        "framing": "calm medium-wide shot with water and lily pad both visible",
+        "camera": "locked water-level view",
+        "pacing": {
+          "setupSeconds": 1.5,
+          "actionSeconds": 3,
+          "reactionSeconds": 1.5
+        },
+        "speechStartSeconds": 0.8,
+        "startState": "Mama frog faces tadpole from lily pad; tadpole rests below.",
+        "visibleAction": "Tadpole swims a small semicircle and settles close to the lily pad.",
+        "endState": "Tadpole rests in the water beside lily pad; Mama frog remains close above.",
+        "performanceCue": "Joy is conveyed by a gentle tail sweep and closeness, not a human smile.",
+        "viewerShouldNotice": "Tadpole ends safely near Mama without leaving water.",
+        "acceptance": {
+          "mustSee": [
+            "Tadpole stays underwater and legless",
+            "Frog stays on lily pad"
+          ],
+          "rejectIf": [
+            "Tadpole climbs ashore",
+            "Frog hugs with human arms",
+            "Sudden night-time jump"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "07",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No human hands or painted smiles",
+          "No new animals",
+          "No text"
+        ]
+      }
+    }
+  ],
+  "contentCreation": {
+    "audienceAnalysis": {
+      "childProfile": "中国 24–36 个月孩子。能指认鸭子和青蛙的明显差别，不读字幕。",
+      "caregiverProfile": "家长需要简单的中文指认，以及离开屏幕后的动物图卡游戏。",
+      "sensory": "小蝌蚪、鸭子、青蛙外形差别要大，池塘保持浅而清楚。",
+      "attention": "每镜只出现一个寻找对象，重复提问但每次看见新线索。",
+      "cognition": "孩子能看出鸭嘴和青蛙不一样，但还不能理解复杂身份推理。",
+      "emotion": "找妈妈可以着急，结尾必须看见妈妈并感到安全。",
+      "language": "英文问句 Are you my mom? 跟着寻找出现。孩子可用中文或手势回答。",
+      "lifeTransfer": "看完用鸭子和青蛙玩具再问一次。",
+      "inspiration": "把找妈妈做成可指认的外形游戏：先遇到不像妈妈的，再看见真正的妈妈。"
+    },
+    "directorStatement": {
+      "theme": "小蝌蚪找妈妈，先认错，再找到青蛙妈妈。",
+      "coreEmotion": "寻找、小小的落空、最后安心。",
+      "childGrasp": "拿掉字幕，孩子仍能指出鸭子不是妈妈，青蛙才是。",
+      "styleRationale": "写实池塘研究给家长看，动物外形必须真实、清楚、可指认。"
+    },
+    "worldBible": {
+      "floorPlan": "浅池塘。左边芦苇，右边大荷叶。小蝌蚪在水中，鸭子游过，青蛙蹲在荷叶上。",
+      "lightAndColor": "自然晨光，黑色小蝌蚪、棕鸭、绿蛙对比清楚。",
+      "cameraSide": "水面高度固定机位，不跳出池塘。",
+      "pointableObjects": [
+        "小蝌蚪",
+        "鸭嘴",
+        "荷叶上的青蛙"
+      ]
+    },
+    "characterBible": [
+      {
+        "name": "Tadpole",
+        "silhouette": "无腿黑色小蝌蚪，透明尾鳍。",
+        "visualDescription": "Small legless charcoal-black tadpole with a translucent finned tail.",
+        "want": "Find Mom.",
+        "obstacle": "The first animals are not Mom.",
+        "arc": "From asking the wrong animal to staying with Mama frog."
+      },
+      {
+        "name": "Duck",
+        "silhouette": "棕白色成鸭，宽扁嘴。",
+        "visualDescription": "Adult brown-and-cream duck with a broad bill and feathers.",
+        "want": "Swim past and answer kindly.",
+        "obstacle": "The tadpole mistakes the duck for Mom.",
+        "arc": "A friendly wrong guess, not a villain."
+      },
+      {
+        "name": "Mama Frog",
+        "silhouette": "绿色成蛙，蹲在荷叶上。",
+        "visualDescription": "Adult green pond frog with a pale throat, crouching on a lily pad.",
+        "want": "Let the tadpole find her.",
+        "obstacle": "The tadpole has not reached the lily pad yet.",
+        "arc": "Appears clearly and stays near the tadpole."
+      }
+    ],
+    "storySpine": "The tadpole asks where Mom is, meets a duck, then finds Mama frog on the lily pad.",
+    "beatBoard": [
+      {
+        "id": "01",
+        "want": "Ask where Mom is.",
+        "obstacle": "Mom is not in view yet.",
+        "turn": "The tadpole looks across the pond.",
+        "childCanPointTo": "the tadpole"
+      },
+      {
+        "id": "02",
+        "want": "Ask the first animal.",
+        "obstacle": "The duck is not Mom.",
+        "turn": "The duck shows a broad bill.",
+        "childCanPointTo": "the duck bill"
+      },
+      {
+        "id": "03",
+        "want": "Keep searching.",
+        "obstacle": "The pond still has no frog.",
+        "turn": "The tadpole swims on.",
+        "childCanPointTo": "the swimming tadpole"
+      },
+      {
+        "id": "04",
+        "want": "Check the next clue.",
+        "obstacle": "A folded wing can confuse the guess.",
+        "turn": "The duck raises one wing.",
+        "childCanPointTo": "the duck wing"
+      },
+      {
+        "id": "05",
+        "want": "Look toward the lily pad.",
+        "obstacle": "The frog is not fully clear yet.",
+        "turn": "A green shape appears.",
+        "childCanPointTo": "the lily pad"
+      },
+      {
+        "id": "06",
+        "want": "Ask again.",
+        "obstacle": "The tadpole is still unsure.",
+        "turn": "The tadpole approaches the pad.",
+        "childCanPointTo": "the tadpole near the pad"
+      },
+      {
+        "id": "07",
+        "want": "See Mom.",
+        "obstacle": "The child needs a clear reveal.",
+        "turn": "Mama frog is fully visible.",
+        "childCanPointTo": "the green frog"
+      },
+      {
+        "id": "08",
+        "want": "Stay safe.",
+        "obstacle": "The search must end.",
+        "turn": "Mama stays near the tadpole.",
+        "childCanPointTo": "Mama frog"
+      }
+    ]
+  }
+}

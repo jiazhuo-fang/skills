@@ -1,0 +1,11 @@
+{
+  "name": "english-picturebook-video-skill",
+  "version": "3.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "example": "node skills/english-picturebook-video/scripts/validate-story.mjs examples/benny-and-the-apple/storyboard.json --write-report",
+    "test": "PICTUREBOOK_VIDEO_ENV=/tmp/picturebook-video-skill-test.env node --test tests/*.test.mjs"
+  }
+}

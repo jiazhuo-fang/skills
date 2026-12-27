@@ -1,0 +1,39 @@
+# Story → video → assembly: paper production review
+
+This is a **logic and local-code** walkthrough, not an actual Seedance generation or a trial with 2–3-year-old families. For this audience the resulting video remains a **caregiver reference**, not a screen-time recommendation. The child-facing extension is audio, paper pictures and physical play. The independent v3 simulation is at package root `examples/china-toddler-tadpole/storyboard.json`.
+
+## What the previous twelve-shot production reveals
+
+`little-tadpole-finds-mom-v3/storyboard.json` proposes twelve 5–6-second shots (66 seconds on paper). The extant `outputs/final.timeline.json` is **62.2 seconds**: measured narration across twelve WAV files totals **45.144 seconds**, plus configured per-shot breathing room of **1.4 seconds**, after the existing minimum duration and frame rounding. `transitionSeconds: 0` makes every seam a hard cut. The old story assigns no speakers; the project uses one imported voice path and cannot establish duck/turtle/frog dialogue identity by its script.
+
+The current copy of that old `storyboard.json` is **invalid JSON** (missing commas after Chinese lines in scenes 05, 08 and 11). Do not mutate this previously delivered project just to run a simulation: doing so would change story approval tokens and obscure which source produced the archived MP4. Repair/restore it separately before attempting any regeneration. Its clip model preference also names the obsolete `...mini-260128` ID; a newly submitted video would fail local preflight. Existing rendered files are not proof that the currently edited project is ready for new production.
+
+Creative gaps: the first actual question lands in scene 04, about **16.3 seconds** into the archived final; two consecutive setup shots and an introduction precede it. Duck, turtle and frog then repeat largely the same ask/reply pattern. This gives many paid clips but little new causal information for a toddler. It also leaves 11 visual boundaries to inspect without actual last-frame chaining. These are editorial findings, not measurements of child enjoyment.
+
+## Revised eight-shot screenplay: every shot has a job
+
+The new independent draft uses one familiar pond, one wrong guess and one visible location change:
+
+1. **01 · 5.5s, tadpole:** “Where is Mom?” appears immediately. It turns toward a distant shape. Budget: 1.5s orient, 2.5s turn, 1.5s pause.
+2. **02 · 5s, adult duck:** Floats closer; its broad bill/feathers can be seen. 1s orient, 2.5s paddle, 1.5s settle.
+3. **03 · 5.5s, tadpole:** “Are you my mom?” The characters face each other; the listener knows who asked.
+4. **04 · 6s, duck, selected pilot:** “No. I am a duck.” One feathered wing opens briefly: the “no” has an on-screen reason. The line starts after a short setup. If wing identity or visibility fails, reject before paying for the other videos.
+5. **05 · 5.5s, tadpole:** Swims continuously from reeds to lily pad while spotting a green frog. This **bridge shot** prevents an unexplained spatial teleport from duck to frog. A 0.3s crossfade marks the change of pond area; it does not pretend the source clips have matching real boundary frames.
+6. **06 · 5.5s, tadpole:** Repeats “Are you my mom?” while below the frog on the leaf.
+7. **07 · 5.5s, frog mother:** “Yes. I am your mom.” Distinct reassuring adult voice; frog stays on four legs and tadpole stays underwater.
+8. **08 · 6s, tadpole:** Settles near mother; no anatomically impossible hug or walking.
+
+Authored shot time: **44.5 seconds**. One 0.3s overlap gives **44.2 seconds planned final runtime**, excluding any manually added ending card. Per-shot whole-second requests would provision **47 requested video seconds** (not a price quote). `generation-plan` may pack consecutive same-speaker `same_space` shots when they fit the model ceiling; speaker changes still split units. Every proposed clip is between 5 and 6 seconds, inside the Seedance 2.6 Flash range of 4–30 seconds. The screenplay supplies a setup/action/reaction budget and optional `speechStartSeconds` so a duck does not finish its answer before the wing reveal. These times are editorial targets, **not** a model guarantee of exact second-by-second motion. Word/rate speech estimates are explicitly hypothetical until audio is recorded and probed.
+
+The mother/duck/tadpole have three distinct cast roles/voices. Animals remain real-looking; the speech is a **storybook voiceover**, not a promise of photorealistic lip movement. The built-in renderer still supports only one speaker per shot; a two-way exchange within an uncut shot would need another audio/utterance layer.
+
+## Handoff gates and things that can still block
+
+1. **Write a narrative and creative brief:** target caregiver and child needs, one developmental aim, visual fun mechanism, original rights, character/prop bible and off-screen play. Choose a desired total as an editorial trade-off; no source guarantees that 44 seconds is optimal for every family.
+2. **Budget and inspect the actual prompt before images:** `workflow.mjs validate` checks the v3 schema; `story-plan` reports authored runtime, seam overlaps, speaker order, estimated speech, model-per-shot requests and hard blockers. `prompt-audit` shows the exact compiled anchor/first-frame/video text without reading image bytes into chat or making API requests. Verify the duck pilot includes the actual feather/wing visual, stable water-level camera and anatomy bans; remove conflicting explicit seconds, ratio or in-shot cuts. After stills arrive, re-audit real first-frame dimensions. A shot below the model minimum, above its maximum, using an invalid model, or configured for clip-native-only audio cannot proceed. No requests or grants occur in this step.
+3. **Approve story → record/listen to actual voices:** the v3 workflow now gets **separate narration before any anchor/scene image generation**. Re-run `story-plan` and revise narration, scene count, shot timing, image prompts and grant size if actual speech runs long. `durationSeconds` is now a **minimum v3 scene budget**; old v1/v2 narration-timed projects keep their previous behavior. If speech grows beyond the intended shot, the plan warns and the future clip must be re-reviewed rather than squeezed into the original cut.
+4. **Anchor and still frames:** confirm the tadpole is legless and visible despite real scale differences with duck/frog; check reeds/pad geography and first pose. A single combined anchor may be hard to judge for creatures of very different sizes; require a clear reference atlas or separate manual reference checking. Do not equate exact textual states with pixels.
+5. **Preview → selected pilot → remaining clips:** first review that voices, dialogue positions and subtitles work in the still-image preview. Choose shot 04 for the paid expressive pilot, QC its full motion and distinct duck voice, then approve before submitting the other seven clips. Do not let a quick scene-01 pilot stand in for the hard action.
+6. **Assemble and review:** continuous action uses cuts; the reeds→lily-pad seam is a short crossfade. The compositor must keep dialogue outside overlap, SRT on measured starts, and any music ducked. Every raw clip requires QC + human acceptance; after rendering, inspect full-film seams/voice/subtitle timing and record a final decision. Automatic thumbnails, black/freeze checks and duration checks cannot certify that the animal identity or joke works.
+
+Remaining unproven points: provider account/model access and billing, the animation model's performance on real animals, whether the generated wing action succeeds, whether returned last frames actually match the next shot, the quality of actual TTS acting, and child/caregiver usability. None of those was inferred from this paper simulation or synthetic test media.

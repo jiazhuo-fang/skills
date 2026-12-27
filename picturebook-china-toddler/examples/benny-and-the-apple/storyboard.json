@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 2,
+  "title": "Benny and the Apple",
+  "profile": "vertical-short",
+  "learningGoal": "See that a lost apple can be returned, and a new friend can say goodnight.",
+  "videoPlan": {
+    "pilotSceneId": "03"
+  },
+  "stylePrefix": "Children’s picture-book illustration, wax crayon and colored-pencil cartoon, cute rounded simple shapes, bright yet soft colors, visible directional crayon strokes, grainy uneven coloring, clear paper texture, short repeated scribble strokes in grass and backgrounds. Warm, playful atmosphere. No text, letters, logos, watermarks, or interface elements.",
+  "visualBible": {
+    "anchorDescription": "Benny is a small brown bunny with long soft ears and a shy smile. Apple is a round bright-red fruit with tiny leaf, rosy cheeks, and a friendly smile. Both keep rounded silhouettes and visible wax-crayon texture.",
+    "mustKeep": [
+      "small brown bunny",
+      "round smiling red apple",
+      "wax crayon paper texture",
+      "no on-screen text"
+    ]
+  },
+  "sceneCount": 6,
+  "scenes": [
+    {
+      "id": "01",
+      "title": "The apple is already rolling",
+      "english": "Look, the red apple is rolling away.",
+      "chinese": "看，红苹果正在滚走。",
+      "durationSeconds": 4,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. A bright red apple is already mid-roll on a scribbly meadow path, Benny turning toward it in surprise, full body, vertical 9:16.",
+      "motionPrompt": "The apple keeps rolling away from Benny; Benny’s ears lift as he notices. Stable camera, no new objects or text.",
+      "shot": {
+        "startState": "Apple is already rolling; Benny has just noticed.",
+        "visibleAction": "Apple rolls farther down the path while Benny turns to follow.",
+        "endState": "Benny faces the rolling apple, ready to chase.",
+        "camera": "locked wide shot",
+        "viewerShouldNotice": "The story starts with a visible problem, not a still pose.",
+        "acceptance": {
+          "rejectIf": [
+            "Apple is static in the opening frame",
+            "Benny is looking away from the apple"
+          ]
+        }
+      }
+    },
+    {
+      "id": "02",
+      "title": "A first hello",
+      "english": "Hello, said the apple with a little smile.",
+      "chinese": "“你好。”苹果带着小小的笑容说。",
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny has caught up; Apple smiles up at him on the same path, vertical 9:16.",
+      "motionPrompt": "Apple rocks once as if speaking; Benny kneels and nods. Stable camera, no new characters or text.",
+      "shot": {
+        "startState": "Benny faces the stopped apple.",
+        "visibleAction": "Apple smiles and Benny nods hello.",
+        "endState": "Benny and Apple face each other.",
+        "camera": "locked medium shot",
+        "viewerShouldNotice": "The apple is a friend, not just a lost object.",
+        "acceptance": {
+          "rejectIf": [
+            "Apple has no face",
+            "Benny walks away"
+          ]
+        }
+      }
+    },
+    {
+      "id": "03",
+      "title": "The apple tips toward the ditch",
+      "english": "Wait, the apple is tipping toward the ditch.",
+      "chinese": "等等，苹果正朝小沟歪过去。",
+      "durationSeconds": 6,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Apple leans at the edge of a shallow grassy ditch; Benny reaches out, vertical 9:16.",
+      "motionPrompt": "Apple tips toward the ditch; Benny reaches and steadies it with both paws. One clear rescue action, stable camera.",
+      "shot": {
+        "startState": "Apple leans at the ditch edge.",
+        "visibleAction": "Benny catches and steadies the tipping apple.",
+        "endState": "Benny holds Apple safely away from the ditch.",
+        "camera": "locked medium shot",
+        "viewerShouldNotice": "The rescue is visible in the paws and the ditch, not only in the line.",
+        "acceptance": {
+          "rejectIf": [
+            "Apple falls out of frame",
+            "Benny does not touch the apple"
+          ]
+        }
+      }
+    },
+    {
+      "id": "04",
+      "title": "Uphill together",
+      "english": "Together, they climbed the sunny yellow hill.",
+      "chinese": "他们一起爬上洒满阳光的黄色小山。",
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny carries Apple up a sunny yellow hill, vertical 9:16.",
+      "motionPrompt": "Benny takes two steps uphill while holding Apple; sun glow stays steady. Stable camera.",
+      "shot": {
+        "startState": "Benny holds Apple at the foot of the hill.",
+        "visibleAction": "Benny climbs two steps uphill.",
+        "endState": "They stand halfway up the hill.",
+        "camera": "locked wide shot",
+        "viewerShouldNotice": "They are going home together.",
+        "acceptance": {
+          "rejectIf": [
+            "Apple is left behind",
+            "The hill is missing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "05",
+      "title": "The waiting tree",
+      "english": "At last, the apple tree waved them home.",
+      "chinese": "终于，苹果树朝他们挥了挥手。",
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. An apple tree waits in a small orchard; Benny lifts Apple toward it, vertical 9:16.",
+      "motionPrompt": "Tree leaves sway; Benny lifts Apple toward the tree. Stable camera, no text.",
+      "shot": {
+        "startState": "They arrive at the orchard.",
+        "visibleAction": "Benny lifts Apple toward the waiting tree.",
+        "endState": "Apple is back under its tree.",
+        "camera": "locked wide shot",
+        "viewerShouldNotice": "The apple has returned home.",
+        "acceptance": {
+          "rejectIf": [
+            "The tree is missing",
+            "Apple stays in Benny’s paws at the end"
+          ]
+        }
+      }
+    },
+    {
+      "id": "06",
+      "title": "Goodnight, friend",
+      "english": "Goodnight, Benny, whispered the happy apple.",
+      "chinese": "“晚安，本尼。”快乐的苹果轻声说。",
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny waves goodbye as Apple rests beneath the tree at twilight, vertical 9:16.",
+      "motionPrompt": "Benny gives one slow wave; Apple smiles; a few leaves move. Gentle still camera.",
+      "shot": {
+        "startState": "Apple rests under the tree; Benny stands nearby.",
+        "visibleAction": "Benny waves goodnight.",
+        "endState": "Benny turns toward home; Apple stays under the tree.",
+        "camera": "locked medium shot",
+        "viewerShouldNotice": "The goodbye is the story result.",
+        "acceptance": {
+          "rejectIf": [
+            "A word card covers the goodbye",
+            "Benny leaves without waving"
+          ]
+        }
+      }
+    }
+  ],
+  "contentCreation": {
+    "audienceAnalysis": {
+      "childProfile": "4–8 year-old picture-book viewers who can follow a short chase and a visible rescue.",
+      "caregiverProfile": "A caregiver can pause and ask where the apple is going, without turning the film into a quiz.",
+      "sensory": "Bright red apple, brown bunny, meadow path and ditch must stay large and separate.",
+      "attention": "Each beat has one centre: rolling apple, hello, rescue, climb, return, goodbye.",
+      "cognition": "The child can see a lost apple, a new friend, and a return home.",
+      "emotion": "The ditch is a small worry, quickly resolved. No fear and no scolding.",
+      "language": "One short English line per scene, with a Chinese caption for the adult.",
+      "lifeTransfer": "After the film, a child can roll a ball and bring it back.",
+      "inspiration": "A familiar lost-and-found game: the apple rolls away, becomes a friend, and goes home."
+    },
+    "directorStatement": {
+      "theme": "A lost apple can be returned, and a new friend can say goodnight.",
+      "coreEmotion": "Surprise, then care, then a warm goodbye.",
+      "childGrasp": "Without captions, the child can still see the apple roll, get rescued, and go home.",
+      "styleRationale": "Wax-crayon picture-book shapes keep Benny and the apple readable in every shot."
+    },
+    "worldBible": {
+      "floorPlan": "A meadow path runs toward a shallow ditch, then a yellow hill, then a small orchard tree.",
+      "lightAndColor": "Warm daylight, red apple against green grass, no night scare.",
+      "cameraSide": "Camera stays on the path side; Benny and the apple keep a clear left-right chase.",
+      "pointableObjects": [
+        "red apple",
+        "shallow ditch",
+        "apple tree"
+      ]
+    },
+    "characterBible": [
+      {
+        "name": "Benny",
+        "silhouette": "Small brown bunny with long ears.",
+        "visualDescription": "Small brown bunny, long soft ears, shy smile.",
+        "want": "Catch the rolling apple and keep it safe.",
+        "obstacle": "The apple rolls away and later tips toward a ditch.",
+        "arc": "From surprise to helping a friend home."
+      },
+      {
+        "name": "Apple",
+        "silhouette": "Round bright-red fruit with a tiny leaf.",
+        "visualDescription": "Round bright-red apple with a tiny leaf, rosy cheeks and a friendly smile.",
+        "want": "Get home to the tree.",
+        "obstacle": "It rolls away and nearly falls into the ditch.",
+        "arc": "From a runaway object to a friend who says goodnight."
+      }
+    ],
+    "storySpine": "Benny sees a red apple roll away, meets it, saves it from a ditch, and brings it home to say goodnight.",
+    "beatBoard": [
+      {
+        "id": "01",
+        "want": "See where the apple is going.",
+        "obstacle": "The apple is already rolling away.",
+        "turn": "Benny notices and turns to follow.",
+        "childCanPointTo": "the rolling apple"
+      },
+      {
+        "id": "02",
+        "want": "Meet the apple.",
+        "obstacle": "Benny has only just caught up.",
+        "turn": "The apple smiles and says hello.",
+        "childCanPointTo": "the smiling apple"
+      },
+      {
+        "id": "03",
+        "want": "Keep the apple safe.",
+        "obstacle": "The apple tips toward the ditch.",
+        "turn": "Benny steadies it with both paws.",
+        "childCanPointTo": "Benny holding the apple"
+      },
+      {
+        "id": "04",
+        "want": "Take the apple home.",
+        "obstacle": "The hill is still ahead.",
+        "turn": "They climb together.",
+        "childCanPointTo": "the yellow hill"
+      },
+      {
+        "id": "05",
+        "want": "Return the apple.",
+        "obstacle": "They have not reached the tree yet.",
+        "turn": "Benny lifts the apple to the waiting tree.",
+        "childCanPointTo": "the apple tree"
+      },
+      {
+        "id": "06",
+        "want": "Say goodbye.",
+        "obstacle": "The visit is ending.",
+        "turn": "Benny waves and the apple says goodnight.",
+        "childCanPointTo": "Benny waving"
+      }
+    ]
+  }
+}

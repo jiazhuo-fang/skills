@@ -1,0 +1,46 @@
+# OS / editor
+.DS_Store
+**/.DS_Store
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.picturebook-video.env
+**/.picturebook-video.env
+**/byteplus-ark-state.json
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local skill workspaces and generated media
+**/projects/
+**/productions/
+**/assets/anchors/*
+**/assets/images/*
+**/assets/clips/*
+**/assets/audio/*
+**/assets/last-frames/
+!**/assets/**/.gitkeep
+**/outputs/*.mp4
+**/outputs/*.mov
+**/outputs/*.wav
+**/outputs/*.mp3
+**/outputs/*.png
+**/outputs/*.jpg
+**/outputs/*.jpeg
+**/outputs/review-frames/
+**/outputs/qc-thumbs/
+**/outputs/preview-segments/
+**/outputs/final-segments/
+**/workflow-state.json
+**/preferences.json
+**/.workflow.lock
+**/outputs/.render/
+**/outputs/*timeline.json
+**/outputs/*srt
+**/outputs/delivery-report.json

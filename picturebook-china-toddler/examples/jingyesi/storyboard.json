@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "title": "静夜思",
+  "profile": "classical-poem",
+  "spokenLanguage": "zh-CN",
+  "learningGoal": "孩子能指出床前地上的月光、天上的圆月亮，以及院门口那盏家里的灯。",
+  "videoPlan": { "pilotSceneId": "02" },
+  "sourceWork": {
+    "title": "静夜思",
+    "author": "李白",
+    "text": "床前明月光，疑是地上霜。举头望明月，低头思故乡。"
+  },
+  "stylePrefix": "Warm Chinese picture-book night for ages 2-4, rounded readable shapes, clear faces and hands, high-contrast clothing, bright moon, lived-in Tang courtyard house, no text, letters, logos or watermarks.",
+  "visualBible": {
+    "setting": "唐代木构小院的卧房连着庭院。镜头在屋里，朝门槛外看。左边木床，中间木门槛，门槛外是平整庭院土地，右边直棂窗，窗外大圆月亮和矮桂树，深处院门边一盏暖黄家灯。",
+    "anchorDescription": "固定角色阿月：约四岁，圆脸，大而清楚的黑眼睛，额前没有碎发遮眼，头顶两个小圆髻，浅麦色皮肤。上身月白短袄，外罩柿红背心，下身靛蓝裤子，脚穿深灰布鞋。绘本比例，头稍大，四肢清楚。全片只有阿月一个人。表情只在刚醒来、好奇、抬头看懂、安静看见家灯之间变化，不哭闹，也不做鬼脸。",
+    "mustKeep": [
+      "阿月：两个小圆髻、圆脸、月白短袄、柿红背心、靛蓝裤子、深灰布鞋",
+      "左边木床和月白被子",
+      "直棂木窗和大圆月亮",
+      "庭院土地在门槛外",
+      "院门边暖黄家灯",
+      "画面无文字"
+    ]
+  },
+  "contentCreation": {
+    "audienceAnalysis": {
+      "childProfile": "2–4 岁孩子靠看、听、指和模仿进入故事，不读字幕。2 岁多半能指认一个大东西，3–4 岁开始能跟上简单因果，但仍难懂比喻和跳时空。",
+      "caregiverProfile": "家长决定看不看、怎么陪、看完能不能接到生活里。未满 3 岁按家长陪看材料处理，不把片子当成孩子独自观看的内容。家长需要能立刻指、立刻问的一句中文。",
+      "sensory": "夜里可以静，但不能黑到看不清脸和手。月光块要大，柿红背心要跳出来，月亮要圆而完整。声音只留诗句、轻夜风和脚步，不叠热闹配乐。",
+      "attention": "每一拍只留一个注意中心：先是地上的光，再是像霜的白，再是月亮，最后是家灯。床、窗、灯都在，但不抢这一拍该指的东西。",
+      "cognition": "疑是地上霜对孩子不是修辞，而是看得见的误认：地上白白的，像霜，后来发现是月光。故乡不能讲成抽象词，要落成院门口那盏家里的灯。",
+      "emotion": "夜里醒来、一个人在屋里，可能不安。误认做成游戏，不做成恐怖。结尾回到家灯，让孩子感到家还在。",
+      "language": "四句诗按原句朗读，孩子跟的是声音节奏。家长可跟着说：光、霜、月亮、灯。字幕给家长，不挡住动作。",
+      "lifeTransfer": "看完可以一起看真月亮，或在灯下看地上的光，再找一找家里的灯。",
+      "inspiration": "这首诗对 2–4 岁最有用的，不是成人的羁旅愁，而是四次可以指认的发现。孩子熟悉床、夜、光、月亮和家；能模仿的动作是坐起来、走过去、伸手指、抬头、低头。剧情就跟着这些动作走。"
+    },
+    "directorStatement": {
+      "theme": "夜里醒来的阿月弄明白床前地上的白光：先以为是霜，抬头看见月亮，低头看见家里的灯。",
+      "coreEmotion": "从好奇，到小小的疑惑，再到看懂，最后安心。",
+      "childGrasp": "拿掉诗句和字幕，孩子仍应能指出：地上有光，白白的像霜，天上有月亮，门口有灯。",
+      "styleRationale": "暖色绘本夜景，固定中全景，脸和手始终清楚。镜头不炫技，因为这个年龄需要先看清人和物在哪里。"
+    },
+    "worldBible": {
+      "floorPlan": "竖幅画面里，镜头站在卧房内，朝门槛外的庭院看。左边是木床，中间是木门槛，门槛外是平整庭院土地。右边是直棂窗，窗外上方是大圆月亮和一棵矮桂树。庭院深处是院门，门边挂一盏暖黄家灯。月光只铺在门槛外的地上，不铺进屋里当雪。",
+      "lightAndColor": "主光是冷白月光，照亮地面和阿月的脸。唯一暖色是院门边的家灯。夜色偏蓝，但脸、手和柿红背心必须清楚。",
+      "cameraSide": "摄影机始终留在卧房这一侧，不跨过门槛，不绕到庭院回望屋里。床永远在画面左边，窗永远在画面右边。",
+      "pointableObjects": ["床前地上的月光", "像霜一样白的地面", "天上的圆月亮", "院门口的家灯"],
+      "marks": [
+        { "label": "木床", "place": "画面左，阿月起卧的位置" },
+        { "label": "门槛", "place": "画面中，屋里和院子的分界" },
+        { "label": "地上月光", "place": "门槛外庭院土地，床的正前方" },
+        { "label": "直棂窗和月亮", "place": "画面右上方" },
+        { "label": "家灯", "place": "庭院深处院门边" }
+      ]
+    },
+    "characterBible": [
+      {
+        "name": "阿月",
+        "silhouette": "两个小圆髻、柿红背心、短小结实的孩子身形，侧影也能认出来。",
+        "visualDescription": "约四岁，圆脸，大黑眼睛，头顶两个小圆髻，月白短袄，柿红背心，靛蓝裤子，深灰布鞋。",
+        "want": "弄明白床前地上那块白光是什么。",
+        "obstacle": "白光看起来像霜，夜里又只有她一个人。",
+        "arc": "刚醒来看见光，走近去认，抬头发现是月亮，低头看见家灯，安心下来。"
+      }
+    ],
+    "storySpine": "阿月夜里醒来，想弄明白床前地上的白光；她先以为是霜，抬头看见月亮，再低头看见家灯，知道家还在。",
+    "beatBoard": [
+      {
+        "id": "01",
+        "want": "看清床前地上为什么亮了。",
+        "obstacle": "刚醒来，门外地面刚才还是暗的。",
+        "turn": "阿月坐起来，看见床前门外地上一大块亮月光。",
+        "childCanPointTo": "床前地上的光"
+      },
+      {
+        "id": "02",
+        "want": "走近确认那块白是什么。",
+        "obstacle": "地面白白的，看起来像霜。",
+        "turn": "阿月走到门槛，伸手指着门外像霜的月光。",
+        "childCanPointTo": "地上白白的一层"
+      },
+      {
+        "id": "03",
+        "want": "知道白光从哪里来。",
+        "obstacle": "刚才一直低头看地。",
+        "turn": "阿月抬起头，看见窗外又大又圆的月亮。",
+        "childCanPointTo": "天上的月亮"
+      },
+      {
+        "id": "04",
+        "want": "在夜里找到可依靠的东西。",
+        "obstacle": "看完月亮，夜还是静的。",
+        "turn": "阿月低下头，看见院门口那盏家里的灯。",
+        "childCanPointTo": "家灯"
+      }
+    ],
+    "caregiverGuide": {
+      "before": "夜里把灯调暗一点，问孩子：床前地上会有什么？",
+      "during": "第一镜指地上的光；第二镜问：这是霜吗？第三镜一起抬头找月亮；第四镜找门口的灯。孩子用手指就够了。",
+      "after": "月亮在哪儿？家里的灯在哪儿？不要求孩子背诗。",
+      "offscreenPlay": "关掉屏幕，带孩子看窗外或门口的灯，再看看地上有没有一块光。"
+    }
+  },
+  "sceneCount": 4,
+  "scenes": [
+    {
+      "id": "01",
+      "title": "床前明月光",
+      "chinese": "床前明月光",
+      "english": "",
+      "durationSeconds": 7,
+      "imagePrompt": "First frame. Keep 阿月 exactly: about four years old, round face, large clear black eyes, two small round hair tufts, moon-white jacket, persimmon-orange vest, indigo trousers, dark gray cloth shoes. Tang timber room. 阿月 lies on her side on the left wooden bed, moon-white quilt pulled to the chest. The courtyard earth beyond the threshold is still dim. Lattice window on the right, large round moon and small osmanthus tree outside. Courtyard gate and warm lamp visible in the distance. Camera stays inside the room. No text.",
+      "motionPrompt": "阿月 sits up on the left bed, turns her whole body toward the threshold, and looks at the bright moonlight patch on the courtyard ground in front of the bed. Locked medium-wide camera inside the room. No new characters, no text, no costume change.",
+      "interaction": {
+        "caregiverCue": "指一指：床前地上亮了。",
+        "childMayDo": "看向地上的光，或用手指。"
+      },
+      "shot": {
+        "continuityFromPrevious": "opening",
+        "setting": "唐代木构小院的卧房连着庭院。镜头在屋里，朝门槛外看。左边木床，中间木门槛，门槛外是平整庭院土地，右边直棂窗，窗外大圆月亮和矮桂树，深处院门边一盏暖黄家灯。",
+        "framing": "中全景，同时看见左边的床、中间的门槛和门外地面。",
+        "shotSize": "中全景",
+        "cameraAngle": "平视，略低于成人视线，接近孩子站着看的高度",
+        "camera": "固定中全景，不推近，不摇移，不切换",
+        "screenDirection": "阿月从画面左边的床上坐起，身体转向画面中央的门槛，不走到床的右边。",
+        "blocking": "开场阿月侧躺在左边床上。坐起后坐到左边床沿，面向门槛，看门外地上的月光。",
+        "floorMarks": "起点：左边床上。终点：左边床沿，双脚朝向门槛。",
+        "startState": "阿月侧躺在左边床上，月白被子盖到胸口；门外庭院地面还是暗的。",
+        "visibleAction": "阿月坐起来，转身面向门槛，看床前门外地上那一大块亮月光。",
+        "endState": "阿月坐在左边床沿，面向门槛，看着门外地上的亮月光。",
+        "performanceCue": "刚醒来，眼睛睁大，好奇，不害怕。",
+        "sound": "诗句「床前明月光」；很轻的夜风；被子轻轻擦过。",
+        "viewerShouldNotice": "孩子能指出床前门外地上那一块亮月光，也能认出阿月。",
+        "aiRisk": "模型可能让阿月直接坐在床沿，或把月光画到墙上。",
+        "fallback": "如果坐起动作不稳，就保持中全景，只要求从躺到坐、脸转向门槛，月光必须在门外地上。",
+        "acceptance": {
+          "mustSee": [
+            "阿月的两个小圆髻、月白短袄和柿红背心",
+            "左边木床",
+            "床前门外地上的大块亮月光",
+            "直棂木窗"
+          ],
+          "rejectIf": [
+            "人物换脸、换衣或变成另一个人",
+            "月光只在墙上或窗上，床前地上没有亮块",
+            "床不在左边",
+            "画面出现文字"
+          ]
+        }
+      }
+    },
+    {
+      "id": "02",
+      "title": "疑是地上霜",
+      "chinese": "疑是地上霜",
+      "english": "",
+      "durationSeconds": 8,
+      "imagePrompt": "First frame. Keep 阿月 and the same Tang room. 阿月 sits on the left bed edge facing the threshold, looking at the bright moonlight on the courtyard earth. The ground light is already visible. Lattice window, quilt and distant home lamp stay the same. Camera inside the room. No text.",
+      "motionPrompt": "阿月 stands up from the left bed, walks two steps to the inner side of the threshold, and points down at the frost-like moonlight on the courtyard ground. The white is moonlight on packed earth, not indoor snow. Locked medium-wide camera. No new characters, no costume change.",
+      "interaction": {
+        "caregiverCue": "问一句：地上白白的，是霜吗？",
+        "childMayDo": "看、摇头、点头，或跟着指。"
+      },
+      "shot": {
+        "continuityFromPrevious": "same_space",
+        "setting": "唐代木构小院的卧房连着庭院。镜头在屋里，朝门槛外看。左边木床，中间木门槛，门槛外是平整庭院土地，右边直棂窗，窗外大圆月亮和矮桂树，深处院门边一盏暖黄家灯。",
+        "framing": "中全景，人物从床边走到门槛，门外地面保持可见。",
+        "shotSize": "中全景",
+        "cameraAngle": "平视，略低于成人视线",
+        "camera": "固定中全景，不推近，不摇移，不切换",
+        "screenDirection": "阿月从左边床沿走向中央门槛，始终面朝门外地面，不跳到窗边。",
+        "blocking": "阿月从左边床沿站起，走两步停在门槛内侧，右手指向门外地上的白光。",
+        "floorMarks": "起点：左边床沿。终点：门槛内侧，脚不跨出门槛。",
+        "startState": "阿月坐在左边床沿，面向门槛，看着门外地上的亮月光。",
+        "visibleAction": "阿月站起来，走到门槛，伸手指着门外地上像霜一样白的月光。",
+        "endState": "阿月站在门槛内侧，手指着门外地上像霜的月光。",
+        "performanceCue": "好奇，微微皱眉，像在问：地上怎么白了？",
+        "sound": "诗句「疑是地上霜」；两步轻轻的布鞋声。",
+        "viewerShouldNotice": "门外地上白白的一层看起来像霜，其实是月光；霜不在屋里。",
+        "aiRisk": "模型可能在屋里堆雪，或让阿月跨出门槛、换到床的右边。",
+        "fallback": "如果走路不稳，就让阿月从床沿站起后停在门槛内侧再指向地面，白光仍只在门外土地上。",
+        "acceptance": {
+          "mustSee": [
+            "阿月仍是同一张圆脸、两个小圆髻和柿红背心",
+            "她站在门槛内侧并指向门外地面",
+            "庭院土地上像霜的白色月光"
+          ],
+          "rejectIf": [
+            "屋里出现雪堆或冰",
+            "人物跳到床的右边",
+            "门外地面的白光消失",
+            "人物换装"
+          ]
+        }
+      }
+    },
+    {
+      "id": "03",
+      "title": "举头望明月",
+      "chinese": "举头望明月",
+      "english": "",
+      "durationSeconds": 7,
+      "imagePrompt": "First frame. Keep 阿月 and the same Tang courtyard. 阿月 stands inside the threshold, right hand still pointing down at the frost-like moonlight on the courtyard ground. Large round moon already visible above the lattice window. Camera inside the room. No text.",
+      "motionPrompt": "阿月 lowers her pointing hand, lifts her head, and looks up at the large round moon above the lattice window. Locked medium-wide camera. The moon stays large and visible. No new characters, no costume change.",
+      "interaction": {
+        "caregiverCue": "一起抬头：月亮在哪儿？",
+        "childMayDo": "抬头看，或指向月亮。"
+      },
+      "shot": {
+        "continuityFromPrevious": "same_space",
+        "setting": "唐代木构小院的卧房连着庭院。镜头在屋里，朝门槛外看。左边木床，中间木门槛，门槛外是平整庭院土地，右边直棂窗，窗外大圆月亮和矮桂树，深处院门边一盏暖黄家灯。",
+        "framing": "中全景，抬头后仍能看见人物全身和窗外大圆月亮。",
+        "shotSize": "中全景",
+        "cameraAngle": "平视，月亮已在画面上方，不靠推镜去找月亮",
+        "camera": "固定中全景，不推近，不摇移，不切换",
+        "screenDirection": "阿月停在门槛内侧，目光从下方地面抬到右上方的月亮。",
+        "blocking": "阿月放下右手，原地抬头，身体仍面向门外，不转身看镜头。",
+        "floorMarks": "起点和终点都在门槛内侧，只改变头部方向。",
+        "startState": "阿月站在门槛内侧，手指着门外地上像霜的月光。",
+        "visibleAction": "阿月放下手指，抬起头，望向窗外天上的大圆月亮。",
+        "endState": "阿月站在门槛内侧，抬头望着窗外的大圆月亮。",
+        "performanceCue": "恍然看懂，眼睛跟着月亮，嘴巴微微张开。",
+        "sound": "诗句「举头望明月」；夜风仍轻。",
+        "viewerShouldNotice": "目光从地面抬到天上，孩子能指出那一轮大月亮。",
+        "aiRisk": "模型可能让月亮变小、消失，或让阿月看镜头。",
+        "fallback": "如果抬头不清楚，就保持月亮又大又圆，只要求下巴抬起、眼睛看向月亮。",
+        "acceptance": {
+          "mustSee": [
+            "阿月抬头",
+            "窗外又大又圆的月亮",
+            "同一套月白短袄、柿红背心和两个小圆髻"
+          ],
+          "rejectIf": [
+            "月亮消失或小到看不见",
+            "人物不抬头",
+            "人物看镜头而不看月亮",
+            "人物换脸换衣"
+          ]
+        }
+      }
+    },
+    {
+      "id": "04",
+      "title": "低头思故乡",
+      "chinese": "低头思故乡",
+      "english": "",
+      "durationSeconds": 8,
+      "imagePrompt": "First frame. Keep 阿月 and the same Tang courtyard. 阿月 stands inside the threshold looking up at the large round moon. The moon stays in the sky. In the distance, a warm yellow home lamp glows beside the courtyard gate. Camera inside the room. No text, no word card.",
+      "motionPrompt": "阿月 lowers her head, turns her face toward the warm home lamp by the courtyard gate, and holds that look. The moon stays visible. Locked medium-wide camera. No smile-as-joke, no new characters, no costume change.",
+      "interaction": {
+        "caregiverCue": "再找一找：家里的灯在哪儿？",
+        "childMayDo": "指向家灯，或靠向家长。"
+      },
+      "shot": {
+        "continuityFromPrevious": "same_space",
+        "setting": "唐代木构小院的卧房连着庭院。镜头在屋里，朝门槛外看。左边木床，中间木门槛，门槛外是平整庭院土地，右边直棂窗，窗外大圆月亮和矮桂树，深处院门边一盏暖黄家灯。",
+        "framing": "中全景，低头后仍能看见月亮和院门边的家灯。",
+        "shotSize": "中全景",
+        "cameraAngle": "平视，家灯在庭院深处，月亮仍留在上方",
+        "camera": "固定中全景，不推近，不摇移，不切换",
+        "screenDirection": "阿月仍站在门槛内侧，目光从右上方月亮落到深处院门的家灯。",
+        "blocking": "阿月低下头，脸转向院门边的暖黄灯，停住。不走回床上，也不出门。",
+        "floorMarks": "全程停在门槛内侧。",
+        "startState": "阿月站在门槛内侧，抬头望着窗外的大圆月亮。",
+        "visibleAction": "阿月低下头，转身望向院门边那盏暖黄色的家灯。",
+        "endState": "阿月站在门槛内侧，低头望向院门边的家灯，月亮仍在天上。",
+        "performanceCue": "安静看见家灯，眼神软下来，不哭，也不笑场。",
+        "sound": "诗句「低头思故乡」；结尾留一点安静。",
+        "viewerShouldNotice": "孩子能指出院门口那盏家里的灯；结尾停在想家，不出现词语卡片。",
+        "aiRisk": "模型可能让家灯或月亮消失，或加上字幕卡片。",
+        "fallback": "如果转头不清楚，就保持家灯一直亮着，只要求阿月低头看向那盏灯。",
+        "acceptance": {
+          "mustSee": [
+            "阿月低头望向家灯",
+            "天上仍有月亮",
+            "院门边暖黄家灯",
+            "同一套衣服"
+          ],
+          "rejectIf": [
+            "家灯消失",
+            "月亮消失",
+            "出现词语卡片",
+            "人物笑场或换装"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 3,
+  "title": "Where Is My Sock?",
+  "profile": "china-toddler-2-3",
+  "sceneCount": 5,
+  "videoPlan": {
+    "pilotSceneId": "03"
+  },
+  "audience": {
+    "market": "CN",
+    "ageMonths": [
+      24,
+      36
+    ],
+    "homeLanguage": "zh-CN",
+    "englishStartingPoint": "new",
+    "caregiver": "parent"
+  },
+  "creativeIntent": {
+    "childNeed": "Enjoy a familiar search game while noticing a funny visual clue.",
+    "caregiverNeed": "An easy Chinese question and an ordinary sock game to try away from screens.",
+    "developmentGoal": "Notice an object's location and ask for help with a simple question.",
+    "observableResponse": "Points to the sock on Bunny's head, looks for a real sock, or joins the search in Chinese or gesture.",
+    "englishPhrase": "Where is my sock?",
+    "usageMoment": "When finding a sock while getting dressed with a caregiver.",
+    "playfulMechanic": "The child can see the sock on Bunny's head before Bunny can; each failed search reveals a different harmless object.",
+    "resolution": "Mama points to the head; Bunny discovers the sock and laughs, without being mocked.",
+    "screenUse": "caregiver-reference",
+    "parentGuide": {
+      "before": "和孩子拿一只真袜子：小兔的袜子去哪儿了？",
+      "during": "找到枕头和篮子时指一指：袜子在这里吗？孩子用手指或中文回答都可以。",
+      "after": "你发现袜子在哪儿？不催孩子说英文，先听他说或看他指。",
+      "offscreenPlay": "关掉屏幕，把真袜子藏到枕头旁，轮流找；想听英文时只播放配套声音。"
+    }
+  },
+  "stylePrefix": "Original warm wax-crayon picture-book illustration; soft natural light, uncluttered bedroom, stable colors and rounded silhouettes. No text, letters, logos, watermarks or interface.",
+  "visualBible": {
+    "anchorDescription": "Bunny is a small cream rabbit with short rounded ears and a blue shirt. Mama is a taller cream rabbit with a green apron. One red sock has a white toe; a blue mitten and a yellow toy boot are distinct decoys. Bedroom layout: cushion on the left, laundry basket on the right. Keep all characters and props consistent.",
+    "mustKeep": [
+      "Bunny's cream fur and blue shirt",
+      "Mama's green apron",
+      "red sock with white toe",
+      "cushion left, basket right",
+      "no on-screen text"
+    ]
+  },
+  "cast": [
+    {
+      "id": "bunny",
+      "visualDescription": "Small cream rabbit, blue shirt, short ears; curious, never distressed.",
+      "voice": "en-US-AnaNeural",
+      "voiceRole": "child",
+      "voiceStyle": "Gentle, curious childlike English; natural rhythm, never shrill."
+    },
+    {
+      "id": "mama",
+      "visualDescription": "Taller cream rabbit, green apron; warm smile, reassuring gestures.",
+      "voice": "en-US-JennyNeural",
+      "voiceRole": "caregiver",
+      "voiceStyle": "Calm adult English, kind rather than correcting or teasing."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "title": "The silly clue",
+      "beat": "hook",
+      "speaker": "bunny",
+      "lineType": "dialogue",
+      "english": "Where is my sock?",
+      "chinese": "我的袜子去哪儿了？",
+      "durationSeconds": 5,
+      "imagePrompt": "Child's bedroom, cushion left, laundry basket right. Bunny stands in the center with the red white-toe sock visibly balanced on Bunny's head and looks down for it. Keep approved character anchor and simple uncluttered layout.",
+      "motionPrompt": "From Bunny looking down with the sock on the head, Bunny slowly turns toward the cushion. End facing the cushion; sock stays on the head. Single stable medium shot; no new objects, no cut or text.",
+      "shot": {
+        "setting": "child's bedroom",
+        "characterIds": [
+          "bunny"
+        ],
+        "framing": "medium shot, Bunny and sock fully visible",
+        "camera": "locked camera, eye-level",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 3,
+          "reactionSeconds": 1
+        },
+        "startState": "Bunny looks down; red sock rests on Bunny's head.",
+        "visibleAction": "Bunny turns slowly toward the cushion to search.",
+        "endState": "Bunny faces cushion; red sock remains on head.",
+        "performanceCue": "Bunny's eyes scan the floor with curious concentration; no distress.",
+        "viewerShouldNotice": "The sock is on Bunny's head although Bunny looks down.",
+        "acceptance": {
+          "mustSee": [
+            "Red white-toe sock clearly visible on Bunny's head",
+            "Bunny looks toward the left cushion"
+          ],
+          "rejectIf": [
+            "Sock disappears or changes color",
+            "Camera crops out the head"
+          ]
+        },
+        "continuityFromPrevious": "opening",
+        "negativeConstraints": [
+          "No on-screen text",
+          "No change to the red sock or Bunny's shirt",
+          "No camera jump"
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "title": "Not under the cushion",
+      "beat": "explore",
+      "speaker": "bunny",
+      "lineType": "dialogue",
+      "english": "Where is my sock?",
+      "chinese": "我的袜子去哪儿了？",
+      "durationSeconds": 5,
+      "imagePrompt": "Same bedroom and anchor, same red sock on Bunny's head. Bunny reaches toward the cushion on the left; a blue mitten is partly visible under it. The laundry basket stays on the right.",
+      "motionPrompt": "Bunny lifts the cushion once and finds only the blue mitten. End holding the mitten while facing the basket; red sock stays on head. Locked camera, no extra action or text.",
+      "shot": {
+        "setting": "child's bedroom",
+        "characterIds": [
+          "bunny"
+        ],
+        "framing": "medium shot, cushion left and basket right",
+        "camera": "locked camera, eye-level",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 2.5,
+          "reactionSeconds": 1.5
+        },
+        "startState": "Bunny faces cushion; red sock remains on head.",
+        "visibleAction": "Bunny lifts the cushion to reveal a blue mitten.",
+        "endState": "Bunny holds blue mitten and faces basket; red sock remains on head.",
+        "performanceCue": "Brief puzzled look at the mitten, then curious look toward the basket.",
+        "viewerShouldNotice": "The blue mitten is not the red sock still on Bunny's head.",
+        "acceptance": {
+          "mustSee": [
+            "One cushion lift reveals the blue mitten",
+            "Red sock remains visible on Bunny's head"
+          ],
+          "rejectIf": [
+            "Mitten turns into a sock",
+            "Bunny touches the sock too early"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "01",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "No extra characters",
+          "No sock under the cushion",
+          "No on-screen text"
+        ]
+      },
+      "interaction": {
+        "caregiverCue": "妈妈指向小兔头顶：你看到了吗？",
+        "childMayDo": "用手指头顶、笑一笑，或说“在头上”。"
+      }
+    },
+    {
+      "id": "03",
+      "title": "Not in the basket",
+      "beat": "surprise",
+      "speaker": "bunny",
+      "lineType": "dialogue",
+      "english": "Where is my sock?",
+      "chinese": "我的袜子去哪儿了？",
+      "durationSeconds": 5,
+      "imagePrompt": "Same bedroom, same anchor and red sock on Bunny's head. Bunny holds the blue mitten and peeks into the basket on the right, where a yellow toy boot is visible. Mama waits quietly in the doorway behind Bunny. Cushion remains on the left.",
+      "motionPrompt": "Bunny gently lifts the yellow toy boot out of the basket and pauses in surprise. Mama remains quietly at the doorway. End holding mitten and toy boot, red sock still on head. One primary action, fixed camera, no cut or text.",
+      "shot": {
+        "setting": "child's bedroom",
+        "characterIds": [
+          "bunny",
+          "mama"
+        ],
+        "framing": "medium shot, basket and Bunny clearly visible",
+        "camera": "locked camera, eye-level",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 2,
+          "reactionSeconds": 2
+        },
+        "startState": "Bunny holds blue mitten and faces basket; red sock remains on head.",
+        "visibleAction": "Bunny takes out a yellow toy boot and pauses in surprise.",
+        "endState": "Bunny holds mitten and toy boot; red sock remains on head. Mama stands at doorway.",
+        "performanceCue": "Bunny pauses after the mistaken find; Mama quietly notices the answer from the doorway.",
+        "viewerShouldNotice": "A second wrong object appears while the actual sock is still visible above Bunny's eyes.",
+        "acceptance": {
+          "mustSee": [
+            "Yellow boot and blue mitten remain different objects",
+            "The red sock stays on the head until the pause",
+            "Mama is visible at the doorway"
+          ],
+          "rejectIf": [
+            "Props merge or exchange hands unexpectedly",
+            "Mama teleports into the foreground",
+            "Sock vanishes during the pause"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "02",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "The boot must not become a sock",
+          "Keep red sock on head",
+          "No on-screen text"
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "title": "Mama notices",
+      "beat": "resolve",
+      "speaker": "mama",
+      "lineType": "dialogue",
+      "english": "Look! Your sock is on your head.",
+      "chinese": "瞧，你的袜子就在头顶上！",
+      "durationSeconds": 5,
+      "imagePrompt": "Same bedroom. Mama in the green apron stands in the doorway behind Bunny, who holds a blue mitten and yellow toy boot; the red sock is on Bunny's head. Use approved anchor for both rabbits.",
+      "motionPrompt": "Mama steps closer from the doorway and points to the red sock on Bunny's head. Bunny follows the finger with the eyes. End with Mama pointing and Bunny looking up; no sock removal, no new objects, fixed camera.",
+      "shot": {
+        "setting": "child's bedroom",
+        "characterIds": [
+          "bunny",
+          "mama"
+        ],
+        "framing": "medium two-shot with head, pointing hand and sock in frame",
+        "camera": "locked camera, eye-level",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 3,
+          "reactionSeconds": 1
+        },
+        "startState": "Bunny holds mitten and toy boot; red sock remains on head. Mama stands at doorway.",
+        "visibleAction": "Mama steps closer and points at the sock; Bunny looks up.",
+        "endState": "Mama points to Bunny's head; Bunny looks at the sock.",
+        "performanceCue": "Mama smiles gently; Bunny follows the pointing finger and brightens in recognition.",
+        "viewerShouldNotice": "Mama's finger connects Bunny's gaze to the sock on the head.",
+        "acceptance": {
+          "mustSee": [
+            "Mama's finger visibly points at the red sock",
+            "Bunny's gaze follows the gesture"
+          ],
+          "rejectIf": [
+            "Mama's hand covers the sock",
+            "Bunny removes the sock before seeing it"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "03",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "Do not move sock before Bunny sees it",
+          "Do not swap voices or props",
+          "No on-screen text"
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "title": "There it is",
+      "beat": "settle",
+      "speaker": "bunny",
+      "lineType": "dialogue",
+      "english": "My sock! I found it!",
+      "chinese": "我的袜子！找到了！",
+      "durationSeconds": 5,
+      "imagePrompt": "Same bedroom, Bunny and Mama together, unchanged approved anchors. Bunny looks up at the red white-toe sock on Bunny's head; Mama smiles. Blue mitten and yellow toy boot rest nearby.",
+      "motionPrompt": "Bunny gently takes the red sock from the head and shows it to Mama with a smile. End holding the sock; Mama smiles back. Keep fixed camera and soft pace; no additional action or text.",
+      "shot": {
+        "setting": "child's bedroom",
+        "characterIds": [
+          "bunny",
+          "mama"
+        ],
+        "framing": "medium two-shot, faces and red sock visible",
+        "camera": "locked camera, eye-level",
+        "pacing": {
+          "setupSeconds": 1,
+          "actionSeconds": 2,
+          "reactionSeconds": 2
+        },
+        "startState": "Mama points to Bunny's head; Bunny looks at the sock.",
+        "visibleAction": "Bunny takes the sock from the head and shows it to Mama.",
+        "endState": "Bunny holds red sock; Mama smiles beside Bunny.",
+        "performanceCue": "Bunny laughs softly in relief; Mama responds with an affectionate smile.",
+        "viewerShouldNotice": "The sock removed from the head is the same red sock found at the start.",
+        "acceptance": {
+          "mustSee": [
+            "Bunny takes one intact red sock from the head",
+            "Mama stays beside Bunny and smiles"
+          ],
+          "rejectIf": [
+            "Second sock appears",
+            "Hand or sock deforms or disappears"
+          ]
+        },
+        "continuityFromPrevious": "same_space",
+        "fromSceneId": "04",
+        "seamFromPrevious": {
+          "type": "cut",
+          "durationSeconds": 0
+        },
+        "negativeConstraints": [
+          "Keep exact sock colors",
+          "No new characters",
+          "No on-screen text"
+        ]
+      }
+    }
+  ],
+  "contentCreation": {
+    "audienceAnalysis": {
+      "childProfile": "中国 24–36 个月孩子。能看、指、模仿，不读字幕。喜欢先发现大人还没看见的线索。",
+      "caregiverProfile": "家长需要一句中文提问，以及离开屏幕后能玩的真袜子游戏。3 岁前按家长参考材料处理。",
+      "sensory": "红袜子白袜头要大而清楚。房间只留左边坐垫和右边篮子。",
+      "attention": "每镜一个注意中心：头上的袜子、错误的寻找、妈妈的指向、找到。",
+      "cognition": "孩子能先看见袜子在头上，这是这个年龄能完成的视觉玩笑。",
+      "emotion": "找不到可以着急，但不能惊吓或嘲笑。",
+      "language": "英文短句跟着找的动作出现。孩子可用中文、手势或沉默回答。",
+      "lifeTransfer": "看完用真袜子玩藏找。",
+      "inspiration": "把熟悉的穿衣经验做成孩子先发现的寻找游戏。"
+    },
+    "directorStatement": {
+      "theme": "袜子就在小兔头上，孩子比小兔先看见。",
+      "coreEmotion": "好奇寻找，然后一起发现。",
+      "childGrasp": "拿掉字幕，孩子仍能指出袜子在小兔头上。",
+      "styleRationale": "蜡笔卧室保持干净，红袜子始终是画面里最好认的颜色。"
+    },
+    "worldBible": {
+      "floorPlan": "儿童卧室。左边坐垫，右边洗衣篮。小兔在中间活动，妈妈从旁边进入。",
+      "lightAndColor": "柔和室内光，红袜子是唯一强对比色。",
+      "cameraSide": "固定中景，不换房间，不越过床的另一侧乱跳。",
+      "pointableObjects": [
+        "头上的红袜子",
+        "左边坐垫",
+        "右边篮子"
+      ]
+    },
+    "characterBible": [
+      {
+        "name": "Bunny",
+        "silhouette": "奶油色小兔，短圆耳朵，蓝上衣。",
+        "visualDescription": "Small cream rabbit, short rounded ears, blue shirt.",
+        "want": "Find the missing sock.",
+        "obstacle": "The sock is on Bunny's own head.",
+        "arc": "From searching the room to discovering the sock and smiling."
+      },
+      {
+        "name": "Mama",
+        "silhouette": "更高的奶油色兔子，绿围裙。",
+        "visualDescription": "Taller cream rabbit with a green apron.",
+        "want": "Help Bunny notice the sock.",
+        "obstacle": "Bunny keeps looking down.",
+        "arc": "From watching to pointing, then smiling with Bunny."
+      }
+    ],
+    "storySpine": "Bunny cannot find a sock, searches the wrong places, Mama points to the head, and Bunny finds it.",
+    "beatBoard": [
+      {
+        "id": "01",
+        "want": "Find the sock.",
+        "obstacle": "Bunny looks down and misses the sock on the head.",
+        "turn": "Bunny turns toward the cushion.",
+        "childCanPointTo": "the sock on Bunny's head"
+      },
+      {
+        "id": "02",
+        "want": "Search the cushion.",
+        "obstacle": "The sock is not there.",
+        "turn": "Bunny finds a different object.",
+        "childCanPointTo": "the cushion"
+      },
+      {
+        "id": "03",
+        "want": "Keep looking.",
+        "obstacle": "The next hiding place is also wrong.",
+        "turn": "Another decoy appears.",
+        "childCanPointTo": "the wrong object"
+      },
+      {
+        "id": "04",
+        "want": "Get help.",
+        "obstacle": "Bunny still has not looked up.",
+        "turn": "Mama points to the head.",
+        "childCanPointTo": "Mama pointing"
+      },
+      {
+        "id": "05",
+        "want": "Hold the sock.",
+        "obstacle": "The joke must resolve kindly.",
+        "turn": "Bunny takes the sock and shows Mama.",
+        "childCanPointTo": "the found sock"
+      }
+    ]
+  }
+}

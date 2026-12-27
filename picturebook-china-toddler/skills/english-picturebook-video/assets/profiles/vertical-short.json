@@ -1,0 +1,16 @@
+{
+  "id": "vertical-short",
+  "ratio": "9:16",
+  "sceneCount": 6,
+  "targetDurationSeconds": null,
+  "audienceAge": "4-8",
+  "englishLevel": "CEFR pre-A1 to A1",
+  "captions": [
+    "en",
+    "zh"
+  ],
+  "defaultRoute": "manual-seedance",
+  "artRatio": "9:16",
+  "outputRatio": "9:16",
+  "timing": "narration-plus-pause"
+}
